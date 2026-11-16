@@ -1,0 +1,12 @@
+# 아실 원본 응답 — 중개사 전화번호 등 개인정보가 들어 있음
+tools/snapshots/
+
+# 자동 백업
+index.html.bak-*
+
+# 공급안내 PDF 에서 뽑은 원본 이미지·중간 결과 (extract_plans.py 로 다시 만들 수 있음)
+tools/plans/
+
+# 로그·임시
+*.log
+.claude/
